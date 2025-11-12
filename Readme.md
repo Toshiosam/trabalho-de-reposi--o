@@ -53,8 +53,7 @@ g++ -o teste_lista main_lista.cpp ListaDuplamenteEncadeada.cpp
 ```
 
 ### TAD Deque (Baseado em Lista Dupla)
-Este módulo depende dos arquivos da Lista Duplamente Encadeada 
-(que já estão copiados na pasta tadDeque para garantir a modularidade).
+Este módulo depende dos arquivos da Lista Duplamente Encadeada.
 Navegue até a pasta tadDeque e execute:
 
 ```bash
