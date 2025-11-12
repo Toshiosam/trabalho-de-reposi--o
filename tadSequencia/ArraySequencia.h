@@ -1,9 +1,3 @@
-/* * Arquivo: ArraySequencia.h
- * Define a interface (métodos e atributos) do TAD Sequência 
- * implementado com array dinâmico.
- */
-
-// Isso (header guards) evita que o arquivo seja incluído mais de uma vez
 #ifndef ARRAY_SEQUENCIA_H
 #define ARRAY_SEQUENCIA_H
 

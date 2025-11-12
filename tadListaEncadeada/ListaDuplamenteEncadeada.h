@@ -1,9 +1,3 @@
-/*
- * Arquivo: ListaDuplamenteEncadeada.h
- * Define a interface da Lista Duplamente Encadeada com Sentinelas.
- * Esta classe será a base para o TAD Deque.
- */
-
 #ifndef LISTA_DUPLAMENTE_ENCADEADA_H
 #define LISTA_DUPLAMENTE_ENCADEADA_H
 

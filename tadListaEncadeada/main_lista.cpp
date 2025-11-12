@@ -1,15 +1,3 @@
-/*
- * Arquivo: main_lista.cpp
- * Programa principal (main) para testar a Lista Duplamente Encadeada
- * com Sentinelas.
- *
- * Para compilar este módulo (em Linux/macOS):
- * g++ -o teste_lista main_lista.cpp ListaDuplamenteEncadeada.cpp
- *
- * Para executar:
- * ./teste_lista
- */
-
 #include <iostream>
 #include "ListaDuplamenteEncadeada.h" // Inclui a nossa classe de Lista
 

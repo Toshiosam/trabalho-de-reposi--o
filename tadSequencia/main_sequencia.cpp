@@ -1,13 +1,3 @@
-/*
- * Arquivo: main_sequencia.cpp
- * Programa principal (main) para testar o TAD Sequência.
- *
- * Para compilar este módulo (em Linux/macOS):
- * g++ -o teste_sequencia main_sequencia.cpp ArraySequencia.cpp
- *
- * Para executar:
- * ./teste_sequencia
- */
 
 #include <iostream>
 #include "ArraySequencia.h" // Inclui a nossa classe

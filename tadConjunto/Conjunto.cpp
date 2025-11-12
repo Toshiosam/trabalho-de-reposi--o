@@ -1,8 +1,3 @@
-/*
- * Arquivo: Conjunto.cpp
- * Contém a implementação (o código) dos métodos do TAD Conjunto.
- */
-
 #include "Conjunto.h"
 #include <iostream>
 
@@ -44,6 +39,7 @@ void Conjunto::resize() {
 
 // 'const' no final significa: "Este método promete não alterar
 // nenhum membro da classe (como array, tamanho ou capacidade)".
+
 bool Conjunto::contains(int elem) const {
     // Busca linear: percorre todos os elementos
     for (int i = 0; i < tamanho; i++) {

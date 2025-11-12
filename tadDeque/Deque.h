@@ -1,10 +1,3 @@
-/*
- * Arquivo: Deque.h
- * Define a interface do TAD Deque.
- * Este TAD é implementado USANDO a ListaDuplamenteEncadeada.
- * (Relação de Composição)
- */
-
 #ifndef DEQUE_H
 #define DEQUE_H
 
@@ -44,7 +37,7 @@ public:
     void print() const;
 
 private:
-    // A "mágica" está aqui:
+   
     // O Deque TEM UMA ListaDuplamenteEncadeada
     // Este é o único membro de dados da classe.
     ListaDuplamenteEncadeada listaPrivada; 

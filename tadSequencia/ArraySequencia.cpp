@@ -1,9 +1,3 @@
-/*
- * Arquivo: ArraySequencia.cpp
- * Contém a implementação (o código) dos métodos do TAD Sequência.
- */
-
-// Inclui o "menu" (o .h) para sabermos quais métodos precisamos implementar
 #include "ArraySequencia.h"
 // Inclui a biblioteca para podermos usar 'std::cout' e 'std::endl' (para imprimir)
 #include <iostream>

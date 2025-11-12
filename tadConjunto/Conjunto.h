@@ -1,8 +1,3 @@
-/* * Arquivo: Conjunto.h
- * Define a interface (métodos e atributos) do TAD Conjunto 
- * implementado com array dinâmico não ordenado.
- */
-
 #ifndef CONJUNTO_H
 #define CONJUNTO_H
 

@@ -1,16 +1,5 @@
-/*
- * Arquivo: main_conjunto.cpp
- * Programa principal (main) para testar o TAD Conjunto.
- *
- * Para compilar este módulo (em Linux/macOS):
- * g++ -o teste_conjunto main_conjunto.cpp Conjunto.cpp
- *
- * Para executar:
- * ./teste_conjunto
- */
-
 #include <iostream>
-#include "Conjunto.h" // Inclui a nossa classe Conjunto
+#include "Conjunto.h" 
 
 int main() {
     std::cout << "--- Teste do TAD Conjunto (Array Nao Ordenado) ---" << std::endl;

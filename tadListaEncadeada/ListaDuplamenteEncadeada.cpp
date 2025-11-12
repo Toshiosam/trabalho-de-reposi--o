@@ -1,9 +1,3 @@
-/*
- * Arquivo: ListaDuplamenteEncadeada.cpp
- * Contém a implementação (o código) da Lista Duplamente Encadeada
- * com Sentinelas.
- */
-
 #include "ListaDuplamenteEncadeada.h"
 #include <iostream>
 

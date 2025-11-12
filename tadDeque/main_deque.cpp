@@ -1,14 +1,3 @@
-/*
- * Arquivo: main_deque.cpp
- * Programa principal (main) para testar o TAD Deque.
- *
- * Para compilar este módulo (em Linux/macOS):
- * g++ -o teste_deque main_deque.cpp Deque.cpp ListaDuplamenteEncadeada.cpp
- *
- * Para executar:
- * ./teste_deque
- */
-
 #include <iostream>
 #include "Deque.h" // Inclui a nossa nova classe Deque
 

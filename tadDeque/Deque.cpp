@@ -1,12 +1,4 @@
-/*
- * Arquivo: Deque.cpp
- * Contém a implementação (o código) dos métodos do TAD Deque.
- * Basicamente "traduz" as chamadas do Deque para as chamadas da Lista.
- */
-
 #include "Deque.h"
-// Não precisamos incluir <iostream> aqui,
-// pois a 'listaPrivada' é quem vai imprimir.
 
 // --- Construtor e Destrutor ---
 
